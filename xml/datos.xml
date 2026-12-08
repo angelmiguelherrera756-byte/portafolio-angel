@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo propietario="Ángel Miguel Herrera Valdez">
+
+  <item id="i01">
+    <nombre>HTML5 semántico</nombre>
+    <categoria>Front-End</categoria>
+    <nivel>85</nivel>
+    <anios>2</anios>
+    <descripcion>Maquetación web con etiquetas semánticas y buenas prácticas de accesibilidad.</descripcion>
+    <herramientas>VS Code, Navegador, W3C Validator</herramientas>
+  </item>
+
+  <item id="i02">
+    <nombre>CSS3 y diseño adaptativo</nombre>
+    <categoria>Front-End</categoria>
+    <nivel>80</nivel>
+    <anios>2</anios>
+    <descripcion>Estilos con Flexbox, Grid, variables CSS y diseño responsive para móvil, tablet y escritorio.</descripcion>
+    <herramientas>CSS3, Flexbox, Grid, Media Queries</herramientas>
+  </item>
+
+  <item id="i03">
+    <nombre>JavaScript (ES6+)</nombre>
+    <categoria>Programación</categoria>
+    <nivel>70</nivel>
+    <anios>2</anios>
+    <descripcion>Lógica de programación, manipulación del DOM y validación de formularios.</descripcion>
+    <herramientas>JavaScript, DOM, Fetch API</herramientas>
+  </item>
+
+  <item id="i04">
+    <nombre>C#</nombre>
+    <categoria>Programación</categoria>
+    <nivel>65</nivel>
+    <anios>2</anios>
+    <descripcion>Programación orientada a objetos y desarrollo de aplicaciones con lógica estructurada.</descripcion>
+    <herramientas>Visual Studio, .NET</herramientas>
+  </item>
+
+  <item id="i05">
+    <nombre>Microsoft SQL Server</nombre>
+    <categoria>Bases de datos</categoria>
+    <nivel>65</nivel>
+    <anios>1</anios>
+    <descripcion>Diseño y consulta de bases de datos relacionales con SQL.</descripcion>
+    <herramientas>SQL Server, SSMS, T-SQL</herramientas>
+  </item>
+
+  <item id="i06">
+    <nombre>Git y GitHub</nombre>
+    <categoria>Herramientas</categoria>
+    <nivel>70</nivel>
+    <anios>1</anios>
+    <descripcion>Control de versiones, commits frecuentes y publicación de sitios con GitHub Pages.</descripcion>
+    <herramientas>Git, GitHub, GitHub Pages</herramientas>
+  </item>
+
+  <item id="i07">
+    <nombre>Soporte de redes y sistemas</nombre>
+    <categoria>Infraestructura</categoria>
+    <nivel>85</nivel>
+    <anios>3</anios>
+    <descripcion>Mantenimiento de hardware, configuración de redes y soporte técnico a usuarios.</descripcion>
+    <herramientas>Redes LAN, Windows, Hardware</herramientas>
+  </item>
+
+  <item id="i08">
+    <nombre>Procesamiento y digitación de datos</nombre>
+    <categoria>Herramientas</categoria>
+    <nivel>90</nivel>
+    <anios>3</anios>
+    <descripcion>Captura, organización y revisión de datos con precisión y rapidez.</descripcion>
+    <herramientas>Excel, Word, Digitación</herramientas>
+  </item>
+
+</catalogo>

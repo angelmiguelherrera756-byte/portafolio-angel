@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de contacto con validación para escribir a Ángel Miguel Herrera Valdez.">
+  <title>Contacto | Ángel Miguel Herrera Valdez</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado-sitio">
+    <div class="contenedor">
+      <a class="logo" href="index.html">Ángel<span>.dev</span></a>
+      <nav class="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Sobre mí</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="contenedor">
+    <h1 class="titulo-pagina">Contacto</h1>
+
+    <div class="contacto-layout">
+      <section class="seccion" aria-labelledby="titulo-form">
+        <h2 id="titulo-form">Envíame un mensaje</h2>
+
+        <div id="mensaje-exito" class="exito" role="status" tabindex="-1" hidden>
+          ¡Gracias! Tu mensaje pasó la validación correctamente. 
+        </div>
+
+        <form id="form-contacto" class="formulario" action="#" method="post">
+          <div class="campo">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="60"
+                   pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü\s]+" data-error="Usa solo letras y espacios."
+                   autocomplete="name" aria-describedby="error-nombre">
+            <p class="error" id="error-nombre" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico *</label>
+            <input type="email" id="correo" name="correo" required autocomplete="email" aria-describedby="error-correo">
+            <p class="error" id="error-correo" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono (opcional)</label>
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9+()\-\s]{7,15}"
+                   data-error="Escribe un teléfono válido (7 a 15 dígitos)." autocomplete="tel" aria-describedby="error-telefono">
+            <p class="error" id="error-telefono" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="asunto">Asunto *</label>
+            <select id="asunto" name="asunto" required aria-describedby="error-asunto">
+              <option value="">Selecciona una opción</option>
+              <option value="proyecto">Propuesta de proyecto</option>
+              <option value="consulta">Consulta general</option>
+              <option value="colaboracion">Colaboración</option>
+            </select>
+            <p class="error" id="error-asunto" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" required minlength="10" maxlength="500" aria-describedby="error-mensaje contador"></textarea>
+            <span class="contador" id="contador">0 / 500</span>
+            <p class="error" id="error-mensaje" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="boton">Enviar mensaje</button>
+        </form>
+      </section>
+
+      <aside class="seccion" aria-labelledby="titulo-datos">
+        <h2 id="titulo-datos">Mis datos</h2>
+        <dl class="datos-lista">
+          <dt>Correo</dt>
+          <dd><a href="mailto:angelmiguelherrera756@gmail.com">angelmiguelherrera756@gmail.com</a></dd>
+          <dt>Teléfono</dt>
+          <dd>(829) 680-5360</dd>
+          <dt>Ubicación</dt>
+          <dd>Barahona, República Dominicana</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="pie-sitio">
+    <p><strong>Ángel Miguel Herrera Valdez</strong></p>
+    <p>Correo: <a href="mailto:angelmiguelherrera756@gmail.com">angelmiguelherrera756@gmail.com</a> | Teléfono: (829) 680-5360</p>
+    <p>Barahona, República Dominicana &mdash; Proyecto Final de Diseño de Páginas y Aplicaciones Web I</p>
+  </footer>
+
+  <script src="js/formulario.js"></script>
+</body>
+</html>

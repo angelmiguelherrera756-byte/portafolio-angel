@@ -1,0 +1,13 @@
+<!-- DTD del catálogo de habilidades y proyectos -->
+<!ELEMENT catalogo (item+)>
+<!ATTLIST catalogo propietario CDATA #REQUIRED>
+
+<!ELEMENT item (nombre, categoria, nivel, anios, descripcion, herramientas)>
+<!ATTLIST item id ID #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT nivel (#PCDATA)>
+<!ELEMENT anios (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT herramientas (#PCDATA)>
